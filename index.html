@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Sederhana — SAYED KAYSAN</title>
+  <meta name="description" content="Situs satu halaman sederhana, responsif, siap pakai." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#06b6d4;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;line-height:1.4;background:linear-gradient(180deg,#071029 0%,#061226 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    header{backdrop-filter:blur(6px);position:sticky;top:0;z-index:40;background:linear-gradient(180deg,rgba(6,11,20,0.6),rgba(6,11,20,0.35));border-bottom:1px solid rgba(255,255,255,0.03)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .brand .logo{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:800;color:#021024}
+    .nav-links{display:flex;gap:18px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7dd3fc);color:#012; font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;padding:64px 0;align-items:center;text-align:center}
+    .hero-inner{display:flex;flex-direction:column;gap:18px;align-items:center}
+    h1{font-size:clamp(28px,4vw,44px);margin:0}
+    p.lead{color:var(--muted);margin:0;max-width:60ch}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    /* Portfolio */
+    .portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .thumb{border-radius:10px;height:140px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted);border:1px solid rgba(255,255,255,0.03);transition:transform 0.2s ease}
+    .thumb:hover{transform:scale(1.03)}
+
+    /* Contact */
+    form{display:grid;gap:12px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);color:inherit}
+    button.primary{padding:12px 20px;border-radius:12px;border:0;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#021024;font-weight:800;font-size:1.1rem;cursor:pointer}
+
+    footer{margin-top:48px;padding:28px 0;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    /* Responsive */
+    @media(min-width:880px){
+      .hero{grid-template-columns:1fr 420px;text-align:left}
+      .hero-inner{align-items:flex-start}
+      .hero-card{padding:22px;border-radius:14px;background:var(--glass);border:1px solid rgba(255,255,255,0.03)}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo">SK</div>
+          <div>
+            <div style="font-size:14px">SAYED KAYSAN</div>
+            <div style="font-size:12px;color:var(--muted)">Web satu halaman</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="nav-links" aria-hidden>
+            <a href="#about">Tentang</a>
+            <a href="#works">Proyek</a>
+            <a href="#contact">Kontak</a>
+          </div>
+          <a class="btn" href="#contact">Hubungi</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Halo — saya SAYED KAYSAN. Saya membuat solusi digital yang rapi dan cepat.</h1>
+        <p class="lead">Ini adalah template web satu halaman: profil singkat, portofolio, fitur, dan formulir kontak. Mudah disesuaikan — ganti teks, gambar, dan tautan sesuai kebutuhan.</p>
+
+        <!-- Tombol besar ke toko online -->
+        <a href="https://contoh.com" target="_blank">
+          <button class="primary">🚀 Kunjungi WEBSITE TOKO ONLINE</button>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2 style="margin-bottom:8px">Tentang Saya</h2>
+      <p class="muted">Saya adalah pengembang web yang fokus pada pembuatan website cepat dan mudah dipelihara. Template ini cocok untuk CV online, landing page produk, atau portofolio pribadi.</p>
+    </section>
+
+    <section id="works" style="margin-top:28px">
+      <h2>Portofolio</h2>
+      <div class="portfolio" style="margin-top:12px">
+        <a href="https://contoh.com" target="_blank" class="thumb">WEBSITE TOKO ONLINE</a>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Kontak</h2>
+      <form onsubmit="handleSubmit(event)">
+        <input id="name" placeholder="Nama" required />
+        <input id="email" type="email" placeholder="Email" required />
+        <textarea id="message" rows="5" placeholder="Pesan" required></textarea>
+        <button class="primary" type="submit">Kirim pesan</button>
+      </form>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> SAYED KAYSAN — Dibuat dengan ❤️</div>
+    </footer>
+  </main>
+
+  <script>
+    // small utilities
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      // open mail client as a fallback (works in most desktop browsers)
+      const subject = encodeURIComponent('Pesan dari ' + name);
+      const body = encodeURIComponent(message + '\n\n--\n' + name + ' (' + email + ')');
+      window.location.href = 'mailto:email@contoh.com?subject=' + subject + '&body=' + body;
+    }
+
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>
